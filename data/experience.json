@@ -1,0 +1,24 @@
+
+[
+    {
+      "id": "innovatech",
+      "company": "experience.data.0.company",
+      "role": "experience.data.0.role",
+      "period": "experience.data.0.period",
+      "description": "experience.data.0.description"
+    },
+    {
+      "id": "freelance",
+      "company": "experience.data.1.company",
+      "role": "experience.data.1.role",
+      "period": "experience.data.1.period",
+      "description": "experience.data.1.description"
+    },
+    {
+      "id": "digicard",
+      "company": "experience.data.2.company",
+      "role": "experience.data.2.role",
+      "period": "experience.data.2.period",
+      "description": "experience.data.2.description"
+    }
+]

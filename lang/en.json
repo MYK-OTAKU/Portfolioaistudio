@@ -1,0 +1,173 @@
+
+{
+  "profile.title": "Software Developer",
+  "profile.bio": "Passionate about creating innovative digital solutions, I transform complex ideas into efficient and user-friendly applications. Specializing in React, Node.js, and Angular.",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "contact": "Contact Me",
+      "services": "My Services"
+    },
+    "currentPosition": {
+      "learnMore": "Learn more"
+    },
+    "socials": {
+      "title": "Let's Connect"
+    },
+    "services": {
+      "title": "My Services",
+      "discoverAll": "Discover all my services"
+    },
+    "projects": {
+      "title": "Recent Projects",
+      "viewAll": "View all my projects"
+    },
+    "contact": {
+      "title": "Let's Work Together",
+      "email": "Your Email",
+      "emailPlaceholder": "example@domain.com",
+      "message": "Your Message",
+      "messagePlaceholder": "Hello Mohamed, let's talk about...",
+      "send": "Send",
+      "sending": "Sending...",
+      "sent": "Message sent successfully!"
+    }
+  },
+  "about": {
+    "bio": {
+      "title": "About Me",
+      "downloadCV": "Download my CV"
+    },
+    "experience": {
+      "title": "Professional Journey"
+    },
+    "skills": {
+      "title": "My Specializations",
+      "main": { "title": "Main Technologies" },
+      "others": { "title": "Other skills" }
+    },
+    "education": {
+      "title": "Education"
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "Explore a selection of my recent work.",
+    "card": {
+      "viewDetails": "View Details"
+    }
+  },
+  "projectDetail": {
+    "back": "Back to projects",
+    "features": "Features",
+    "technologies": "Technologies Used",
+    "liveDemo": "View Live Demo",
+    "viewCode": "View on GitHub",
+    "previous": "Previous Project",
+    "next": "Next Project"
+  },
+  "services": {
+    "intro": {
+      "title": "From Ideas to Solutions: Custom Development",
+      "subtitle": "Transform your vision into a high-performance, intuitive web or mobile application perfectly tailored to your needs."
+    },
+    "methodology": {
+      "title": "How I Work",
+      "step1": { "title": "Discovery", "desc": "Listening to your needs, detailed briefing, and analysis." },
+      "step2": { "title": "Design", "desc": "Mockups, prototypes, and UX/UI validation." },
+      "step3": { "title": "Development", "desc": "Clean code, testing, iterations, and regular reviews." },
+      "step4": { "title": "Deployment", "desc": "Go-live, training, support, and maintenance." }
+    },
+    "cta": {
+      "title": "Ready to Start Your Project?",
+      "button": "Let's Talk"
+    }
+  },
+  "contact": {
+    "title": "Contact Me",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": {
+        "label": "Subject",
+        "placeholder": "Choose a subject",
+        "option1": "New project",
+        "option2": "Freelance mission",
+        "option3": "Technical question",
+        "option4": "Other"
+      },
+      "message": "Message",
+      "button": "Send Message",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent.",
+      "error": "Oops! An error occurred. Please try again."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "experience.data.0.company": "Innovatech Consulting",
+  "experience.data.0.role": "Web Developer Intern",
+  "experience.data.0.period": "2024 - Present",
+  "experience.data.0.description": "Developing and maintaining web applications using React and Node.js. Collaborating within an agile team to deliver high-quality features.",
+  "experience.data.1.company": "Freelance",
+  "experience.data.1.role": "Full-Stack Developer",
+  "experience.data.1.period": "2022 - 2024",
+  "experience.data.1.description": "Designing and developing complete web solutions for various clients, from landing pages to custom management software.",
+  "experience.data.2.company": "Digicard",
+  "experience.data.2.role": "Mobile Development Intern",
+  "experience.data.2.period": "Summer 2022",
+  "experience.data.2.description": "Participated in the development of a cross-platform mobile application with React Native.",
+  "education.data.0.institution": "Cadi Ayyad University",
+  "education.data.0.degree": "Master's in Software Engineering",
+  "education.data.0.period": "2023 - 2025",
+  "education.data.0.details": "Specialization in advanced software architectures and full-stack web development.",
+  "education.data.1.institution": "Cadi Ayyad University",
+  "education.data.1.degree": "Bachelor's in Computer Science",
+  "education.data.1.period": "2020 - 2023",
+  "education.data.1.details": "Acquired fundamentals of algorithms, data structures, and object-oriented programming.",
+  "projects.data.0.title": "Gaming Club Management App",
+  "projects.data.0.shortDescription": "Comprehensive software for managing members, tournaments, and finances of a gaming club.",
+  "projects.data.0.longDescription": "An all-in-one solution designed to simplify the administration of video game clubs. It offers an analytics dashboard, registration management, tournament bracket creation, and an integrated payment system.",
+  "projects.data.0.features.0": "Member and subscription management",
+  "projects.data.0.features.1": "Tournament creation and management system",
+  "projects.data.0.features.2": "Dashboard with statistics",
+  "projects.data.1.title": "Reusable Dashboard Template",
+  "projects.data.1.shortDescription": "A Node/React starter kit with authentication, 2FA, and role management to quickly start SaaS projects.",
+  "projects.data.1.longDescription": "This template aims to accelerate the development of secure web applications. It includes JWT authentication, email verification, two-factor authentication, and role-based permission management.",
+  "projects.data.1.features.0": "JWT Authentication (Access & Refresh tokens)",
+  "projects.data.1.features.1": "Two-Factor Authentication (2FA)",
+  "projects.data.1.features.2": "User and role management",
+  "projects.data.2.title": "QR Code Scanner App",
+  "projects.data.2.shortDescription": "Mobile app to scan and generate QR codes, with history and contextual actions.",
+  "projects.data.2.longDescription": "A simple yet powerful mobile app built with React Native. It allows users to quickly scan QR codes (URL, Wi-Fi, contact) and generate their own codes for easy sharing.",
+  "projects.data.2.features.0": "Fast scanning from the camera",
+  "projects.data.2.features.1": "Generation of various QR code types",
+  "projects.data.2.features.2": "Scan history",
+  "projects.data.3.title": "Restaurant Landing Page",
+  "projects.data.3.shortDescription": "Modern showcase website for a restaurant, with a menu, gallery, and reservation system.",
+  "projects.data.3.longDescription": "Developed in Angular, this responsive site highlights the atmosphere and menu of a restaurant. It integrates a photo gallery, an interactive menu, and a simple reservation form.",
+  "projects.data.3.features.0": "Filterable dynamic menu",
+  "projects.data.3.features.1": "Reservation form",
+  "projects.data.4.title": "E-commerce REST API",
+  "projects.data.4.shortDescription": "Robust backend in Spring Boot for an e-commerce application, managing products, orders, and users.",
+  "projects.data.4.longDescription": "This RESTful API, built with Spring Boot and secured by Spring Security, provides all necessary endpoints for an online store: catalog management, shopping cart, order processing, and user authentication.",
+  "projects.data.4.features.0": "CRUD endpoints for products and categories",
+  "projects.data.4.features.1": "Order lifecycle management",
+  "projects.data.4.features.2": "Security with JWT",
+  "services.data.0.title": "Web Apps & Showcase Sites",
+  "services.data.0.shortDescription": "Creation of corporate sites, e-commerce, and high-performance landing pages with modern technologies.",
+  "services.data.0.longDescription": "From elegant showcase sites to complex e-commerce platforms, I develop custom web solutions that are fast, responsive, and SEO-optimized.",
+  "services.data.1.title": "Mobile Applications",
+  "services.data.1.shortDescription": "Development of cross-platform iOS and Android applications with React Native.",
+  "services.data.1.longDescription": "Reach your users wherever they are with a high-performance mobile app. Using React Native, I create applications for iOS and Android from a single codebase, reducing costs and development time.",
+  "services.data.2.title": "Custom Management Software",
+  "services.data.2.shortDescription": "Software solutions tailored to your business to optimize your workflows and budget.",
+  "services.data.2.longDescription": "Need management software, but generic solutions are too expensive and ill-suited? I create custom applications for your restaurant, shop, club, or library that perfectly match YOUR needs."
+}

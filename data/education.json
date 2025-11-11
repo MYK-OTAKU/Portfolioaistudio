@@ -1,0 +1,17 @@
+
+[
+    {
+        "id": "master",
+        "institution": "education.data.0.institution",
+        "degree": "education.data.0.degree",
+        "period": "education.data.0.period",
+        "details": "education.data.0.details"
+    },
+    {
+        "id": "bachelor",
+        "institution": "education.data.1.institution",
+        "degree": "education.data.1.degree",
+        "period": "education.data.1.period",
+        "details": "education.data.1.details"
+    }
+]

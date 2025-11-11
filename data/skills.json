@@ -1,0 +1,29 @@
+
+{
+    "main": {
+        "title": "about.skills.main.title",
+        "skills": [
+            { "name": "React", "level": 5 },
+            { "name": "Node.js", "level": 5 },
+            { "name": "Angular", "level": 4 },
+            { "name": "Next.js", "level": 4 },
+            { "name": "Spring Boot", "level": 3 }
+        ]
+    },
+    "others": {
+        "title": "about.skills.others.title",
+        "skills": [
+            { "name": "TypeScript" },
+            { "name": "JavaScript" },
+            { "name": "Java" },
+            { "name": "HTML5" },
+            { "name": "CSS3" },
+            { "name": "TailwindCSS" },
+            { "name": "SQL" },
+            { "name": "PostgreSQL" },
+            { "name": "Git" },
+            { "name": "Docker" },
+            { "name": "REST APIs" }
+        ]
+    }
+}

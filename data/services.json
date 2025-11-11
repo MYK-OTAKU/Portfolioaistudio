@@ -1,0 +1,30 @@
+
+[
+  {
+    "id": "web-apps",
+    "title": "services.data.0.title",
+    "icon": "web",
+    "shortDescription": "services.data.0.shortDescription",
+    "longDescription": "services.data.0.longDescription",
+    "technologies": ["React", "Next.js", "Node.js", "Angular"],
+    "examples": ["Landing Page Restaurant", "Portfolio"]
+  },
+  {
+    "id": "mobile-apps",
+    "title": "services.data.1.title",
+    "icon": "mobile",
+    "shortDescription": "services.data.1.shortDescription",
+    "longDescription": "services.data.1.longDescription",
+    "technologies": ["React Native", "Expo"],
+    "examples": ["QR Code Scanner App"]
+  },
+  {
+    "id": "custom-software",
+    "title": "services.data.2.title",
+    "icon": "custom",
+    "shortDescription": "services.data.2.shortDescription",
+    "longDescription": "services.data.2.longDescription",
+    "technologies": ["React", "Node.js", "Sequelize", "Supabase", "Spring Boot"],
+    "examples": ["Gaming Club Management App", "Reusable Dashboard"]
+  }
+]

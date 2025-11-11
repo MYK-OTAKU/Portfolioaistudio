@@ -1,0 +1,173 @@
+
+{
+  "profile.title": "Développeur de Logiciels",
+  "profile.bio": "Passionné par la création de solutions numériques innovantes, je transforme des idées complexes en applications performantes et conviviales. Spécialisé en React, Node.js et Angular.",
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "projects": "Projets",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "contact": "Contactez-moi",
+      "services": "Mes Services"
+    },
+    "currentPosition": {
+      "learnMore": "En savoir plus"
+    },
+    "socials": {
+      "title": "Restons Connectés"
+    },
+    "services": {
+      "title": "Mes Services",
+      "discoverAll": "Découvrir tous mes services"
+    },
+    "projects": {
+      "title": "Projets Récents",
+      "viewAll": "Voir tous mes projets"
+    },
+    "contact": {
+      "title": "Travaillons Ensemble",
+      "email": "Votre Email",
+      "emailPlaceholder": "exemple@domaine.com",
+      "message": "Votre Message",
+      "messagePlaceholder": "Bonjour Mohamed, parlons de...",
+      "send": "Envoyer",
+      "sending": "Envoi en cours...",
+      "sent": "Message envoyé avec succès !"
+    }
+  },
+  "about": {
+    "bio": {
+      "title": "À Propos de Moi",
+      "downloadCV": "Télécharger mon CV"
+    },
+    "experience": {
+      "title": "Parcours Professionnel"
+    },
+    "skills": {
+      "title": "Mes Spécialisations",
+      "main": { "title": "Technologies principales" },
+      "others": { "title": "Autres compétences" }
+    },
+    "education": {
+      "title": "Formation"
+    }
+  },
+  "projects": {
+    "title": "Mes Projets",
+    "subtitle": "Explorez une sélection de mes travaux récents.",
+    "card": {
+      "viewDetails": "Voir détails"
+    }
+  },
+  "projectDetail": {
+    "back": "Retour aux projets",
+    "features": "Fonctionnalités",
+    "technologies": "Technologies Utilisées",
+    "liveDemo": "Voir la démo live",
+    "viewCode": "Voir sur GitHub",
+    "previous": "Projet Précédent",
+    "next": "Projet Suivant"
+  },
+  "services": {
+    "intro": {
+      "title": "Des Idées aux Solutions : Développement sur Mesure",
+      "subtitle": "Transformez votre vision en application web ou mobile performante, intuitive et parfaitement adaptée à vos besoins."
+    },
+    "methodology": {
+      "title": "Comment je Travaille",
+      "step1": { "title": "Découverte", "desc": "Écoute de vos besoins, brief détaillé et analyse." },
+      "step2": { "title": "Conception", "desc": "Maquettes, prototypes, et validation de l'UX/UI." },
+      "step3": { "title": "Développement", "desc": "Code propre, tests, itérations et revues régulières." },
+      "step4": { "title": "Déploiement", "desc": "Mise en ligne, formation, support et maintenance." }
+    },
+    "cta": {
+      "title": "Prêt à Démarrer Votre Projet ?",
+      "button": "Discutons-en"
+    }
+  },
+  "contact": {
+    "title": "Contactez-moi",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse Email",
+      "subject": {
+        "label": "Sujet",
+        "placeholder": "Choisissez un sujet",
+        "option1": "Nouveau projet",
+        "option2": "Mission freelance",
+        "option3": "Question technique",
+        "option4": "Autre"
+      },
+      "message": "Message",
+      "button": "Envoyer le Message",
+      "sending": "Envoi en cours...",
+      "success": "Merci ! Votre message a été envoyé.",
+      "error": "Oups ! Une erreur s'est produite. Veuillez réessayer."
+    }
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  },
+  "experience.data.0.company": "Innovatech Consulting",
+  "experience.data.0.role": "Développeur Web Stagiaire",
+  "experience.data.0.period": "2024 - Présent",
+  "experience.data.0.description": "Développement et maintenance d'applications web en utilisant React et Node.js. Collaboration au sein d'une équipe agile pour livrer des fonctionnalités de haute qualité.",
+  "experience.data.1.company": "Freelance",
+  "experience.data.1.role": "Développeur Full-Stack",
+  "experience.data.1.period": "2022 - 2024",
+  "experience.data.1.description": "Conception et développement de solutions web complètes pour divers clients, de la landing page au logiciel de gestion sur mesure.",
+  "experience.data.2.company": "Digicard",
+  "experience.data.2.role": "Stagiaire Développement Mobile",
+  "experience.data.2.period": "Été 2022",
+  "experience.data.2.description": "Participation au développement d'une application mobile multiplateforme avec React Native.",
+  "education.data.0.institution": "Université Cadi Ayyad",
+  "education.data.0.degree": "Master en Ingénierie Logicielle",
+  "education.data.0.period": "2023 - 2025",
+  "education.data.0.details": "Spécialisation en architectures logicielles avancées et développement web full-stack.",
+  "education.data.1.institution": "Université Cadi Ayyad",
+  "education.data.1.degree": "Licence en Informatique",
+  "education.data.1.period": "2020 - 2023",
+  "education.data.1.details": "Acquisition des fondamentaux de l'algorithmique, des structures de données et de la programmation orientée objet.",
+  "projects.data.0.title": "Application Gestion Club Gaming",
+  "projects.data.0.shortDescription": "Logiciel complet pour la gestion des membres, des tournois et des finances d'un club de gaming.",
+  "projects.data.0.longDescription": "Une solution tout-en-un conçue pour simplifier l'administration des clubs de jeux vidéo. Elle offre un tableau de bord analytique, la gestion des inscriptions, la création d'arbres de tournois et un système de paiement intégré.",
+  "projects.data.0.features.0": "Gestion des membres et des adhésions",
+  "projects.data.0.features.1": "Système de création et gestion de tournois",
+  "projects.data.0.features.2": "Tableau de bord avec statistiques",
+  "projects.data.1.title": "Template Dashboard Réutilisable",
+  "projects.data.1.shortDescription": "Un starter kit Node/React avec authentification, 2FA, et gestion des rôles pour démarrer rapidement des projets SaaS.",
+  "projects.data.1.longDescription": "Ce template vise à accélérer le développement d'applications web sécurisées. Il intègre une authentification JWT, une validation par e-mail, une authentification à deux facteurs, et une gestion des permissions basée sur les rôles.",
+  "projects.data.1.features.0": "Authentification JWT (Access & Refresh tokens)",
+  "projects.data.1.features.1": "Authentification à deux facteurs (2FA)",
+  "projects.data.1.features.2": "Gestion des utilisateurs et des rôles",
+  "projects.data.2.title": "Application Scan QR Code",
+  "projects.data.2.shortDescription": "Application mobile pour scanner et générer des QR codes, avec historique et actions contextuelles.",
+  "projects.data.2.longDescription": "Une application mobile simple mais puissante construite avec React Native. Elle permet aux utilisateurs de scanner rapidement des QR codes (URL, Wi-Fi, contact) et de générer leurs propres codes pour un partage facile.",
+  "projects.data.2.features.0": "Scan rapide depuis la caméra",
+  "projects.data.2.features.1": "Génération de divers types de QR codes",
+  "projects.data.2.features.2": "Historique des scans",
+  "projects.data.3.title": "Landing Page Restaurant",
+  "projects.data.3.shortDescription": "Site vitrine moderne pour un restaurant, avec menu, galerie et système de réservation.",
+  "projects.data.3.longDescription": "Développé en Angular, ce site responsive met en valeur l'ambiance et la carte d'un restaurant. Il intègre une galerie de photos, un menu interactif et un formulaire de réservation simple.",
+  "projects.data.3.features.0": "Menu dynamique filtrable",
+  "projects.data.3.features.1": "Formulaire de réservation",
+  "projects.data.4.title": "API REST pour E-commerce",
+  "projects.data.4.shortDescription": "Backend robuste en Spring Boot pour une application de e-commerce, gérant produits, commandes et utilisateurs.",
+  "projects.data.4.longDescription": "Cette API RESTful, construite avec Spring Boot et sécurisée par Spring Security, fournit tous les endpoints nécessaires pour une boutique en ligne : gestion de catalogue, panier, processus de commande, et authentification des utilisateurs.",
+  "projects.data.4.features.0": "Endpoints CRUD pour produits et catégories",
+  "projects.data.4.features.1": "Gestion du cycle de vie des commandes",
+  "projects.data.4.features.2": "Sécurité avec JWT",
+  "services.data.0.title": "Applications Web & Sites Vitrine",
+  "services.data.0.shortDescription": "Création de sites corporate, e-commerce, et landing pages performantes avec des technologies modernes.",
+  "services.data.0.longDescription": "Des sites vitrines élégants aux plateformes e-commerce complexes, je développe des solutions web sur mesure qui sont rapides, responsives et optimisées pour le référencement.",
+  "services.data.1.title": "Applications Mobiles",
+  "services.data.1.shortDescription": "Développement d'applications iOS et Android multiplateformes avec React Native.",
+  "services.data.1.longDescription": "Atteignez vos utilisateurs où qu'ils soient avec une application mobile performante. En utilisant React Native, je crée des applications pour iOS et Android à partir d'une seule base de code, réduisant les coûts et le temps de développement.",
+  "services.data.2.title": "Logiciels de Gestion Sur-Mesure",
+  "services.data.2.shortDescription": "Solutions logicielles adaptées à votre métier pour optimiser vos flux de travail et votre budget.",
+  "services.data.2.longDescription": "Vous avez besoin d'un logiciel de gestion mais les solutions génériques sont trop chères et inadaptées ? Je crée des applications sur mesure pour votre restaurant, boutique, club ou bibliothèque, qui correspondent exactement à VOS besoins."
+}

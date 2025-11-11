@@ -1,0 +1,17 @@
+
+{
+  "name": "Mohamed Yehiya Koïta",
+  "title": "profile.title",
+  "bio": "profile.bio",
+  "email": "mohamedyehiyakoita@gmail.com",
+  "phone": "+212 620836989",
+  "location": "Maroc",
+  "avatar": "/assets/images/profile.jpg",
+  "cv": "/assets/documents/CV_Mohamed_Yehiya_Koita.pdf",
+  "social": {
+    "github": "https://github.com/MYK73",
+    "linkedin": "https://www.linkedin.com/in/mohamed-yehiya-ko%C3%AFta-004557248/",
+    "instagram": "https://www.instagram.com/myk_dev/",
+    "whatsapp": "https://wa.me/212620836989"
+  }
+}
